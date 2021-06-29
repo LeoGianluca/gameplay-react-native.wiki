@@ -1,3 +1,5 @@
+&nbsp;
+
 ## Configurações do ambiente
 
 Para que possa executar o projeto, vamos começar configurando o ambiente de desenvolvimento, com algumas ferramentas fundamentais.
@@ -112,6 +114,8 @@ Se retornar a versão da cli do Expo, a instalação ocorreu com sucesso.
 Baixe o programa no site oficinal do [VsCode](https://code.visualstudio.com/).
 
 &nbsp;
+
+![Vscode](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/f9dddb31-2111-4767-9e21-2c3f5f5fc85a/vscode.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210629%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210629T000048Z&X-Amz-Expires=86400&X-Amz-Signature=3c38ef5c1d1f642e0f26187981533a3323b9873223537a764589bf6080fd41fc&X-Amz-SignedHeaders=host)
 
 &nbsp;
 
